@@ -127,9 +127,13 @@ FROM order_detail;
 
 -- INDEX
 
--- 15. 고객 이름 검색 성능 향상을 위한 인덱스 생성
+-- 15. 고객 이름 검색 성능 향상을 위한 인덱스 생성 => 기본키를 주로 사용함.
 CREATE INDEX idx_customer_name
 ON customer(name);
+
+-- => 인덱스는 한번에 찾아갈 수 있게 하기 위한 것인데 name이 같을 경우가 같은 이름이 있을 수 있어서 적합하지 않음.
+--CREATE INDEX idx_customer_name
+--ON customer(id);
 
 -- customer 테이블에서 이름으로 검색하는 경우가 많으므로
 -- customer.name 컬럼에 인덱스를 생성하였다.
