@@ -408,7 +408,7 @@ SHOW INDEX FROM customer;
 
 처음에는 부모 테이블보다 먼저 자식 테이블을 생성하여 외래키 오류가 발생했습니다.
 
-→ customer → menu → orders → order_detail 순으로 생성하여 해결했습니다.
+customer → menu → orders → order_detail 순으로 생성하여 해결했습니다.
 
 ### 2. Duplicate key 오류
 
@@ -418,13 +418,13 @@ Duplicate key name 'idx_customer_name'
 
 오류가 발생했습니다.
 
-→ SHOW INDEX로 확인한 뒤 인덱스는 한 번만 생성하도록 수정했습니다.
+SHOW INDEX로 확인한 뒤 인덱스는 한 번만 생성하도록 수정했습니다.
 
 ### 3. No database selected 오류
 
 USE cafe_order_db;를 실행하지 않아 발생했습니다.
 
-→ 데이터베이스를 먼저 선택하도록 수정했습니다.
+데이터베이스를 먼저 선택하도록 수정했습니다.
 
 ## 엘셀과 데이터베이스의 비교
 
